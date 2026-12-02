@@ -4,30 +4,30 @@ cask "pekoe" do
   rename "pekoe_*/share", "share"
   rename "pekoe_*/contrib", "contrib"
 
-  version "0.13.0"
+  version "0.14.0"
 
   on_macos do
     on_arm do
-      sha256 "968515d73e18431f8351ec14b84ce8b1d3d1f34da8e94463bac0f15f6bd63752"
+      sha256 "61e785fc13f3ce23d508c630086a7a63aeae75df150b92c39a0ee30458e07d45"
       url "https://github.com/sakamosu/pekoe/releases/download/v#{version}/pekoe_#{version}_darwin_arm64.tar.gz"
-      rename "pekoe_0.13.0_darwin_arm64/bin/pekoe", "bin/pekoe"
+      rename "pekoe_0.14.0_darwin_arm64/bin/pekoe", "bin/pekoe"
     end
     on_intel do
-      sha256 "0a0169e7b9236d99bb5defef8571378e2ea753c755f00e4beea19d2fe9f1742d"
+      sha256 "1a34de2fcfb7ac18fa75a927b91b8a1feaa38a94de2e98c5904e6c7e847821c0"
       url "https://github.com/sakamosu/pekoe/releases/download/v#{version}/pekoe_#{version}_darwin_amd64.tar.gz"
-      rename "pekoe_0.13.0_darwin_amd64/bin/pekoe", "bin/pekoe"
+      rename "pekoe_0.14.0_darwin_amd64/bin/pekoe", "bin/pekoe"
     end
   end
   on_linux do
     on_arm do
-      sha256 "ad214d6d07f9d6711134405e35d548b680d9cc2d20fc66cf10628fe1bccf2e93"
+      sha256 "c70ef825cb4e4b03d7b558e31d85252ca2ea970d8c0edabdb40febfd310ea2c0"
       url "https://github.com/sakamosu/pekoe/releases/download/v#{version}/pekoe_#{version}_linux_arm64.tar.gz"
-      rename "pekoe_0.13.0_linux_arm64/bin/pekoe", "bin/pekoe"
+      rename "pekoe_0.14.0_linux_arm64/bin/pekoe", "bin/pekoe"
     end
     on_intel do
-      sha256 "485373aeab2a63fc05c582c3e7574b4dd94ba727bb2dc915e77426ae5dcf8bd7"
+      sha256 "e2c2afe6849c3bd83fa526ec3769614261e90f65c12f26a941669c892455058f"
       url "https://github.com/sakamosu/pekoe/releases/download/v#{version}/pekoe_#{version}_linux_amd64.tar.gz"
-      rename "pekoe_0.13.0_linux_amd64/bin/pekoe", "bin/pekoe"
+      rename "pekoe_0.14.0_linux_amd64/bin/pekoe", "bin/pekoe"
     end
   end
 
